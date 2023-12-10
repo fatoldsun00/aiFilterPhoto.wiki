@@ -1,23 +1,48 @@
+# Features
+
+- Can use image create date
+
 # TODO
+
+## General
+
+- dev from scratch or use of a framework (Autogen, langchain)
+- [ ] Select a framework
 
 ## Img2txt
 
 - search models about img2txt (i.e BLIP)
-- fine-tunne img2txt with personnal set of photos
+- fine-tune img2txt with personnal set of photos
 - save information (in metadata ?)
+- [ ] Select which model to use
+- [ ] Test fine tune efficient
+- [ ] Make a script to process a folder
 
-## Graphical interface
+## Extra data
 
-- Graphical interface (see gradio ? vue ? python ?)
+- Even with fine-tune we need more information about subject in photos. By example i would like to filter like this
+"give me all photo with my dad".  
 
 ## Interrogate LLM
 
-- Think about need, is it revelant to use LLM or can we develop a script who search into metadata ? Meanwhile, if we build a script wed can think about fallback throught LLM
-- Aggregate the photo's information as a context for LLM
-- Request LLM again context, in natural langage way and get revelant photos (create sql on the fly ? or vectorStore method ?)
-- Test different open source LLM (chatGPT4ALL, llama, Mosaic, ...)
+- [ ] Study if it's revelant to ask to LLM or if it's better to make an oldschool script (or an oldschool script which fallback to LLM asking)
+- [ ] Study different open source LLM, make pros and cons (chatGPT4ALL, llama, Mosaic, ...)
+- [ ] How to aggregate the photo's information as a context for LLM (this is related to bullet point below)
+- [ ] Study how to make LLM request (create sql on the fly ? vectorStore method ? Or simply aggregate photo blip information into one context, meanwhile this could easily fail into a window context overflow)
+
+## Graphical interface
+
+- [ ] Study need
+- [ ] Select which framework (see gradio ? vue ? python ?)
+- [ ] Analyse field and workflow
+
 
 # Ressources
 
 ## IMG2TXT
 - [BLIP](https://github.com/fatoldsun00/aiFilterPhoto/wiki/BLIP)
+- [Fine tune BLIP](https://colab.research.google.com/drive/1lbqiSiA0sDF7JDWPeS0tccrM85LloVha?usp=sharing#scrollTo=6P3-u0eRxmsa)
+
+## LLM
+- https://github.com/nomic-ai/gpt4all
+
