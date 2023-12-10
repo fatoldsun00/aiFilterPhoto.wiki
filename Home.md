@@ -15,7 +15,7 @@
 
 - search models for img2txt (i.e BLIP)
 - fine-tune img2txt with personnal set of photos
-- save information (in metadata ?)
+- save information (into metadata ?)
 - [ ] Select which model to use
 - [ ] Test fine tune efficient
 - [ ] Make a script to process a folder
