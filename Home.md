@@ -12,6 +12,8 @@
 - [ ] img caption for fine tunning dataset
 - looking for save vectorStore and loader
 - Study how speed up generation (not reload llm when hot reload, etc.)
+- Dive deep use gpu and cpu 
+- test different models, look at the speed / accurency
 
 ## Img2txt
 
