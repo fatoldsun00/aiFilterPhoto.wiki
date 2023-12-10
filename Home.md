@@ -13,7 +13,7 @@
 
 ## Img2txt
 
-- search models about img2txt (i.e BLIP)
+- search models for img2txt (i.e BLIP)
 - fine-tune img2txt with personnal set of photos
 - save information (in metadata ?)
 - [ ] Select which model to use
