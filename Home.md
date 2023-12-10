@@ -7,7 +7,7 @@
 ## General
 
 - dev from scratch or use of a framework (Autogen, langchain)
-- [ ] Select a framework
+- [] Select a framework
 
 ## Img2txt
 
