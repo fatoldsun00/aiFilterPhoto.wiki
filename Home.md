@@ -34,7 +34,9 @@
 - [ ] Study if it's revelant to ask to LLM or if it's better to make an oldschool script (or an oldschool script which fallback to LLM asking)
 - [ ] Study different open source LLM, make pros and cons (chatGPT4ALL, llama, Mosaic, ...)
 - [ ] How to aggregate the photo's information as a context for LLM (this is related to bullet point below)
-- [ ] Study how to make LLM request (create sql on the fly ? vectorStore method ? Or simply aggregate photo blip information into one context, meanwhile this could easily fail into a window context overflow)
+- [ ] Study how to make LLM request (create sql on the fly ? vectorStore method ? Or simply aggregate photo blip information into one context, 
+meanwhile this could easily fail into a window context overflow)
+- [ ] Write good pre-prompt
 
 ## Graphical interface
 
