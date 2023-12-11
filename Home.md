@@ -14,6 +14,7 @@
 - Study how speed up generation (not reload llm when hot reload, etc.)
 - Dive deep use gpu and cpu 
 - test different models, look at the speed / accurency
+- Study major vectorstore
 
 ## Img2txt
 
