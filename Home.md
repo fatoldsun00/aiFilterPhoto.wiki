@@ -18,6 +18,7 @@
 
 ## Img2txt
 
+- Look at lavis https://opensource.salesforce.com/LAVIS/latest/intro.html framework to develop / fine tune and benchmarks
 - search models for img2txt (i.e BLIP)
 - fine-tune img2txt with personnal set of photos
 - save information (into metadata ?)
