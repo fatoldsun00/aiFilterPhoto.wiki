@@ -12,6 +12,7 @@
 - [ ] img caption for fine tunning dataset
 - looking for save vectorStore and loader
 - Study how speed up generation (not reload llm when hot reload, etc.)
+-> make a fastpi sqeuleton to keep llm in memory and not reload on hot reload
 - Dive deep use gpu and cpu 
 - test different models, look at the speed / accurency
 - Study major vectorstore
