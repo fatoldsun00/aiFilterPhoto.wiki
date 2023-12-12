@@ -1,6 +1,7 @@
 # Features
 
 - Can use image create date
+- Edit name and meta data in batch from chat
 
 # TODO
 
